@@ -26,7 +26,7 @@ nss_mmx.zip
 ```
 Then load created game (e.g nss_mmx.zip) in the emulator (File → Load Game), or insert it into slot 2 or 3 from the NSS menu.
 
-### nssmake Options:
+### nssmake options:
 
 | Option | What it does | Default |
 |---|---|---|
