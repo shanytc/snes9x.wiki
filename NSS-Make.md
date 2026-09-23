@@ -1,7 +1,7 @@
 [nssmake.zip](https://github.com/user-attachments/files/32577809/nssmake.zip) is a command-line tool, so you run it from PowerShell or Command Prompt.
 
 
-It needs three files:
+It needs three files (not supplied):
 
 1. The template: `MAGICNSS.BIN`. (the whole magicsns.zip from nocash's site also works.)
 2. The NSS BIOS: `nss.zip`
