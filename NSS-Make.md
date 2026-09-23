@@ -1,4 +1,3 @@
-# NSSMake
 `nssmake.exe` is a command-line tool, so you run it from PowerShell or Command Prompt.
 
 It needs three files:
