@@ -97,6 +97,5 @@ time.
 
 ## Things to know
 
-- HiROM or DSP-1 games (like Super Mario Kart) need the emulator rebuilt with the slot-mapping change I made in nss.cpp/nss.h/memmap.cpp. The tool prints a note when a game needs it. Plain LoROM games work on your current build.
 - Games with other chips (Super FX, SA-1 and so on) get a warning and may not run from the NSS menu.
 - Up to three games in one cabinet: each gets its own GameID automatically, so they won't clash.
