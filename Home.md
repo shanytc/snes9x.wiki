@@ -1,7 +1,7 @@
 # Welcome to the SuperSnes9x wiki!
 
 - Home (You are here)
-- [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/NSS-Make)
+- [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
 - [Super Disc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
 
 ## Files to enhance SuperSnes9x:

@@ -1,5 +1,5 @@
 - [Home](https://github.com/shanytc/snes9x/wiki)
-- [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/NSS-Make)
+- [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
 - Super Disc (You are here)
 
 # Super Disc (SNES CD-ROM)
