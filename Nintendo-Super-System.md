@@ -26,7 +26,7 @@ Left alone on the menu, the cabinet runs each game's attract demo after the cart
 
 ## Playing
 
-Everything on **Emulation → Nintendo Super System** is a physical part of the cabinet. The front panel is in the Windows build; the GTK, Qt and libretro ports run NSS cartridges but have no coin or panel controls yet.
+Everything on **Emulation → Nintendo Super System** is a physical part of the cabinet. The panel is on the Emulation menu in the Windows, GTK and Qt builds; the libretro core runs NSS cartridges but has no panel controls.
 
 | Entry | What it does |
 |---|---|
@@ -40,7 +40,7 @@ Everything on **Emulation → Nintendo Super System** is a physical part of the 
 
 Entries that do nothing in the current state are greyed: the game buttons while a game is playing, and Instructions, paging and Restart outside a paid game.
 
-Every entry also has a hotkey, on the **Super System** tab of Input → Customize Hotkeys. Insert Coin is shared with the SFC-Box tab: one coin key serves whichever cabinet is running.
+Every entry also has a hotkey: the **Super System** tab of Input → Customize Hotkeys (Windows), the NSS rows of Input → Customize Hotkeys (Qt), and the **Arcade** tab of Preferences → Shortcuts (GTK). Insert Coin is shared with the SFC-Box: one coin key serves whichever cabinet is running.
 
 To get back to the game selector, use **Emulation → Hard Reset (Power Cycle)**, which is what an operator does to a cabinet. Changing a cartridge does the same, because the supervisor only looks at its slots when it powers up. Credits survive; they are kept in the cabinet's EEPROM.
 
