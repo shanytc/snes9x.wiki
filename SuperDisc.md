@@ -1,6 +1,5 @@
 - [Home](https://github.com/shanytc/snes9x/wiki)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
-- [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
 - Super Disc (You are here)
 
 # Super Disc (SNES CD-ROM)
@@ -96,6 +95,10 @@ Getting the BIOS to boot discs needed three behaviours that aren't in the publis
 ### What is approximated
 
 The prototype's exact seek and spin-up times and the mechacon's reply latency aren't known; the emulator uses plausible values. Sectors are always reported free of read errors. The prototype's sound chips have unusual part numbers and may differ slightly from a retail SNES; they are emulated as a retail SNES.
+
+## Games
+- No official games were released (?).
+- A homebrew game called `Super Boss Gaiden` (`Super Boss Gaiden (J) (SuperDisc) V1.2b (1).zip`) is available.
 
 ## Testing
 
