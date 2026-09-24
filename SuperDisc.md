@@ -1,5 +1,6 @@
 - [Home](https://github.com/shanytc/snes9x/wiki)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
+- [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
 - Super Disc (You are here)
 
 # Super Disc (SNES CD-ROM)
