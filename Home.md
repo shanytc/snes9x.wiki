@@ -1,6 +1,5 @@
-# Welcome to the snes9x wiki!
+# Welcome to the SuperSnes9x wiki!
 
-## Pages
 - Home (You are here)
 - [NSS Make](https://github.com/shanytc/snes9x/wiki/NSS-Make)
 
