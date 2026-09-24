@@ -104,4 +104,5 @@ With no retail software, the emulation was verified against a purpose-built test
 
 - nocash, *fullsnes*: [SNES Cart CDROM Drive](https://problemkaputt.de/fullsnes.htm#snescartcdromdrive)
 - nocash, *psx-spx*: [CDROM and XA-ADPCM](https://problemkaputt.de/psx-spx.htm)
+- Test CD, [sdtest.zip](https://github.com/user-attachments/files/32607729/sdtest.zip)
 - Issue [#286](https://github.com/shanytc/snes9x/issues/286), pull request [#290](https://github.com/shanytc/snes9x/pull/290)
