@@ -1,3 +1,7 @@
+## Pages
+- [Home](https://github.com/shanytc/snes9x/wiki)
+- NSS Make (You are here)
+
 [nssmake.zip](https://github.com/user-attachments/files/32577809/nssmake.zip) is a command-line tool, so you run it from PowerShell or Command Prompt.
 
 
