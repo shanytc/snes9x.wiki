@@ -4,7 +4,7 @@
 
 # Nintendo SuperDisc (SNES CD-ROM)
 
-The Super Disc was the CD-ROM add-on Sony built for Nintendo around 1991-1992: a SNES with a CD drive (the "SFX-100" / "Play Station" prototype), plus a BIOS cartridge that plugged into the cartridge slot. The deal between the two companies collapsed, the unit was never released, and Sony went on to make its own console. A prototype survived, its BIOS cartridge was dumped (**SDBR v0.95**, "Super Disc boot ROM ver.0.95 Jul. 14, 1992 by Tomomi Abe at SONY"), and nocash documented the hardware in fullsnes.
+The SuperDisc was the CD-ROM add-on Sony built for Nintendo around 1991-1992: a SNES with a CD drive (the "SFX-100" / "Play Station" prototype), plus a BIOS cartridge that plugged into the cartridge slot. The deal between the two companies collapsed, the unit was never released, and Sony went on to make its own console. A prototype survived, its BIOS cartridge was dumped (**SDBR v0.95**, "Super Disc boot ROM ver.0.95 Jul. 14, 1992 by Tomomi Abe at SONY"), and nocash documented the hardware in fullsnes.
 
 SuperSnes9x emulates the BIOS cartridge and the CD unit well enough that the BIOS boots discs the way the hardware did, its built-in hardware tests pass, and homebrew Super Disc software runs.
 
