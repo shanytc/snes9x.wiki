@@ -1,6 +1,6 @@
 - [Home](https://github.com/shanytc/snes9x/wiki)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
-- Super Disc (You are here)
+- Nintendo SuperDisc (You are here)
 
 # Nintendo SuperDisc (SNES CD-ROM)
 
