@@ -1,7 +1,7 @@
 - [Home](https://github.com/shanytc/snes9x/wiki)
 - Nintendo Super System (You are here)
 - [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
-- [Super Disc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
+- [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
 
 # Nintendo Super System
 
