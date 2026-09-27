@@ -157,6 +157,7 @@ The supervisor's reset line resets the SNES CPU, PPU, sound CPU and the cartridg
 - Super Famicom Box [Manual](https://archive.org/details/super-famicom-box-instruction-manual)
 - Super Famicom Box [Guide](https://archive.org/details/super-famicom-box-guide/mode/2up)
 - Super Famicom Box [Translated Menu](https://drive.google.com/file/d/102nPD0ehStJ1iPJlfMdwUWNb-_zDxwU8/view)
+- Super Famicom Box: [Things of Interest](https://www.youtube.com/watch?v=vw422tXp1bQ)
 - nocash, *fullsnes*: [SFC-Box Overview](https://problemkaputt.de/fullsnes.htm#sfcboxoverview) and the chapters after it (HD64180, memory and I/O maps, ports, GROM format, OSD chip, component lists)
 - The nesdev forum thread on dumping and researching the box: [viewtopic.php?t=9597](https://forums.nesdev.org/viewtopic.php?t=9597)
 - MAME: `nintendo/sfcbox.cpp` (the cartridge sets)
