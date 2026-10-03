@@ -145,7 +145,7 @@ A network match in SuperSnes9x: [video](https://github.com/user-attachments/asse
 
 - [xband.retrocomputing.network](https://xband.retrocomputing.network/), the public XBAND revival server
 - [Cinghialotto/xband](https://github.com/Cinghialotto/xband), the server the built-in one is based on
-- XBand reconstructed [patches.zip](https://github.com/user-attachments/files/33009637/patches.zip) (in-memory patches to enable multiplayer).
-- Xband Keyboard Test [XBAND Keyboard Test.zip](https://github.com/user-attachments/files/33009985/XBAND.Keyboard.Test.zip) (this is our test rom built from scratch, it is not the Catapult's rom)
+- XBand game [patches.zip](https://github.com/user-attachments/files/33009637/patches.zip) (in-memory patches to enable multiplayer over ADSP).
+- [XBAND Keyboard Test.zip](https://github.com/user-attachments/files/33009985/XBAND.Keyboard.Test.zip) (test rom built from scratch, it is not the Catapult's keyboard keyboard tester rom)
 
 - Issue [#291](https://github.com/shanytc/snes9x/issues/291)
