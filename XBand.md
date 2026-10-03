@@ -14,7 +14,7 @@ SuperSnes9x emulates the modem box and carries its phone line over the internet 
 
 - **The XBAND BIOS**: `X-Band Modem BIOS (USA).sfc`, 1 MB (a copy with a 512-byte copier header, or a `.zip`, also works). Not supplied.
 - **A game**: one of the [supported games](#supported-games). Other games boot through the box too, but can only be played online if a patch exists for them.
-- **A server**: the public one at `xbserver.retrocomputing.network` ([xband.retrocomputing.network](https://xband.retrocomputing.network/)), or the server built into SuperSnes9x (see [Hosting a server](#hosting-a-server)).
+- **A server**: the public one at `xbserver.retrocomputing.network` ([xband.retrocomputing.network](https://xband.retrocomputing.network/)), or the server built into SuperSnes9x (see [Hosting a server](#hosting-a-server)) - This server does not support match-making for now!
 
 ## Setting it up
 
