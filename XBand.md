@@ -74,7 +74,7 @@ Catapult sold a keyboard for typing X-Mail and chat. It plugs into controller po
 <img width="768" height="728" alt="image" src="https://github.com/user-attachments/assets/bed26612-2ea0-4878-8ad8-da200f1c8c84" />
 
 
-## Supported XBand Games
+## Supported Games
 
 "Catapult patch" means an original 1990s patch survived; "Our patch" means a rebuilt one ships with SuperSnes9x.
 
