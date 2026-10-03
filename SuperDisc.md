@@ -1,6 +1,7 @@
 - [Home](https://github.com/shanytc/snes9x/wiki)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
 - Nintendo SuperDisc (You are here)
+- [XBand](https://github.com/shanytc/snes9x/wiki/XBand)
 
 # Nintendo SuperDisc (SNES CD-ROM)
 
