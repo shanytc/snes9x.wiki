@@ -71,7 +71,10 @@ Catapult sold a keyboard for typing X-Mail and chat. It plugs into controller po
 
 <img width="770" height="734" alt="XBAND Keyboard typing" src="https://github.com/user-attachments/assets/387e4c83-09cb-4db2-b682-7a981eeed582" />
 
-## Supported games
+<img width="768" height="728" alt="image" src="https://github.com/user-attachments/assets/bed26612-2ea0-4878-8ad8-da200f1c8c84" />
+
+
+## Supported XBand Games
 
 "Catapult patch" means an original 1990s patch survived; "Our patch" means a rebuilt one ships with SuperSnes9x.
 
@@ -103,7 +106,7 @@ Games with extra chips work through the box: Super Mario Kart's DSP-1 and DOOM's
 
 ### DOOM
 
-DOOM's XBAND patch was written by Catapult but never shipped. SuperSnes9x rebuilds it from Catapult's source: deathmatch over the network with frags, level changes and game over all working.
+DOOM's XBAND patch was written by Catapult but never shipped. SuperSnes9x reconstructs it, similar to how retrogaming.network does. Deathmatch over the network with frags, level changes and game over all working.
 
 <img width="1565" height="740" alt="DOOM on XBAND" src="https://github.com/user-attachments/assets/89255d47-6fbc-4391-b7bd-6f5ee9a98774" />
 
@@ -143,4 +146,6 @@ A network match in SuperSnes9x: [video](https://github.com/user-attachments/asse
 - [xband.retrocomputing.network](https://xband.retrocomputing.network/), the public XBAND revival server
 - [Cinghialotto/xband](https://github.com/Cinghialotto/xband), the server the built-in one is based on
 - XBand reconstructed [patches.zip](https://github.com/user-attachments/files/33009637/patches.zip) (in-memory patches to enable multiplayer).
+- Xband Keyboard Test [XBAND Keyboard Test.zip](https://github.com/user-attachments/files/33009985/XBAND.Keyboard.Test.zip) (this is our test rom built from scratch, it is not the Catapult's rom)
+
 - Issue [#291](https://github.com/shanytc/snes9x/issues/291)
