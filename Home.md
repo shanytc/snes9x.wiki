@@ -1,7 +1,7 @@
 # Welcome to the SuperSnes9x wiki!
 
-Here you will find guides how to setup the emulator.<br/>
-**We do not supply any roms or bios files with these guides!**
+Here you will find some valuable information and guides how to setup the SuperSnes9x.<br/>
+### Note: we do not supply any roms or bios files with these guides!
 
 - Home (You are here)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
