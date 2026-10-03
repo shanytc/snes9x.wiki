@@ -2,9 +2,9 @@
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
 - [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
 - [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
-- XBAND (You are here)
+- XBand (You are here)
 
-# XBAND
+# XBand
 
 The XBAND (Catapult Entertainment, 1994-1997) was a 2400-baud modem for the SNES and the Genesis. It plugged into the cartridge slot, the game cartridge plugged into the top of it, and it dialled Catapult's servers over the phone line to find an opponent. Players got a profile, stats, rankings, X-Mail and news. The games themselves knew nothing about modems: when a match was made, the server sent the box a small patch for that game, and the box's "Fred" chip spliced it into the game cartridge on the fly, turning a local two-player mode into an online one. The service shut down on April 30, 1997, and with the servers went almost all the patches.
 
