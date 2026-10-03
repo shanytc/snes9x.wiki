@@ -143,4 +143,4 @@ A network match in SuperSnes9x: [video](https://github.com/user-attachments/asse
 - [xband.retrocomputing.network](https://xband.retrocomputing.network/), the public XBAND revival server
 - [Cinghialotto/xband](https://github.com/Cinghialotto/xband), the server the built-in one is based on
 - Issue [#291](https://github.com/shanytc/snes9x/issues/291)
-- XBand reconstructed [patches.zip](https://github.com/user-attachments/files/33009637/patches.zip)
+- XBand reconstructed [patches.zip](https://github.com/user-attachments/files/33009637/patches.zip) - in-memory patch to enable multiplayer.
