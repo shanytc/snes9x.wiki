@@ -2,6 +2,7 @@
 - Nintendo Super System (You are here)
 - [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
 - [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
+- [XBand](https://github.com/shanytc/snes9x/wiki/XBand)
 
 # Nintendo Super System
 
