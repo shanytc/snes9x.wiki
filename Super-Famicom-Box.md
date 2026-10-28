@@ -3,6 +3,7 @@
 - Super Famicom Box (You are here)
 - [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
 - [XBand](https://github.com/shanytc/snes9x/wiki/XBand)
+- [Barcode Battler II](https://github.com/shanytc/snes9x/wiki/Barcode-Battler-II)
 
 # Super Famicom Box
 
