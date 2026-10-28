@@ -3,6 +3,7 @@
 - [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
 - [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
 - XBand (You are here)
+- [Barcode Battler II](https://github.com/shanytc/snes9x/wiki/Barcode-Battler-II)
 
 # XBand
 
