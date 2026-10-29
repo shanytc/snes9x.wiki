@@ -4,6 +4,7 @@
 - [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
 - XBand (You are here)
 - [Barcode Battler II](https://github.com/shanytc/snes9x/wiki/Barcode-Battler-II)
+- [Barcode Boy](https://github.com/shanytc/snes9x/wiki/Barcode-Boy)
 
 # XBand
 
