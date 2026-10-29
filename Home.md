@@ -4,12 +4,12 @@ Here you will find some valuable information and guides how to setup the SuperSn
 ### Note: we do not supply any roms or bios files with these guides!
 
 - Home (You are here)
+- [Barcode Battler II](https://github.com/shanytc/snes9x/wiki/Barcode-Battler-II)
+- [Barcode Boy](https://github.com/shanytc/snes9x/wiki/Barcode-Boy)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
 - [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
 - [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
 - [XBand](https://github.com/shanytc/snes9x/wiki/XBand)
-- [Barcode Battler II](https://github.com/shanytc/snes9x/wiki/Barcode-Battler-II)
-- [Barcode Boy](https://github.com/shanytc/snes9x/wiki/Barcode-Boy)
 
 ## Files to enhance SuperSnes9x:
 1. [acid-tests-pack-0.1.zip](https://github.com/user-attachments/files/31576443/acid-tests-pack-0.1.zip) - based on https://tomek.rekawek.eu/GBEmulatorShootout/
