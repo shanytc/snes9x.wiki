@@ -2,6 +2,7 @@
 - [Barcode Battler II](https://github.com/shanytc/snes9x/wiki/Barcode-Battler-II)
 - [Barcode Boy](https://github.com/shanytc/snes9x/wiki/Barcode-Boy)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
+- [Real Time Clock](https://github.com/shanytc/snes9x/wiki/Real-Time-Clock)
 - Super Famicom Box (You are here)
 - [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
 - [XBand](https://github.com/shanytc/snes9x/wiki/XBand)
