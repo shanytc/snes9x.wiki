@@ -1,10 +1,10 @@
-- [Home](https://github.com/shanytc/snes9x/wiki)
+- [Home](https://github.com/shanytc/snes9x/wiki/)
+- [Barcode Battler II](https://github.com/shanytc/snes9x/wiki/Barcode-Battler-II)
+- [Barcode Boy](https://github.com/shanytc/snes9x/wiki/Barcode-Boy)
 - Nintendo Super System (You are here)
 - [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
 - [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
 - [XBand](https://github.com/shanytc/snes9x/wiki/XBand)
-- [Barcode Battler II](https://github.com/shanytc/snes9x/wiki/Barcode-Battler-II)
-- [Barcode Boy](https://github.com/shanytc/snes9x/wiki/Barcode-Boy)
 
 # Nintendo Super System
 
