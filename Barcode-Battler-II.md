@@ -20,4 +20,44 @@ Rename:<br/>
 ### To enable barcodes preview
 create a folder `battler/` next to the executable (emulator) and extract the content of these files:<br/>
 
+```bash
+├─battler/
+├───batman/
+├───bb1/
+├───bb1box1/
+├───bb1box2/
+├───bb1box3/
+├───bb2/
+├───bb2box1/
+├───bb2box2/
+├───bb2box3/
+├───bbseiden1/
+├───bbseiden2/
+├───bbseiden3/
+├───bbseiden4/
+├───bbsfc/
+├───bbspain/
+├───bfighter1/
+├───bfighter2/
+├───bgame/
+├───breezeland/
+├───bworld/
+├───cbutouden1/
+├───doraemoncorocoro/
+├───dslayer/
+├───fatalfury/
+├───hatterman/
+├───jleague/
+├───marioworld/
+├───meijichoco/
+├───mkart/
+├───ninensei/
+├───odakyu/
+├───sfighterii/
+├───superv1/
+├───worldcup94/
+├───yakyuu/
+└───zelda/
+```
+
 
