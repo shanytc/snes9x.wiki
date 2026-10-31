@@ -35,7 +35,7 @@ To read barcodes with a camera, turn on **Enable Video Camera** and pick the cam
 Download [Barcode Boy](https://github.com/user-attachments/files/34225603/barcodeboy.zip) images.
 
 ### To enable barcodes preview
-create a folder `barcodeboy/` next to the executable (emulator) and extract the content of the zip file
+create a folder `barcodes/barcodeboy/` next to the executable (emulator) and extract the content of the zip file
 
 ```bash
 ├─barcodes/
