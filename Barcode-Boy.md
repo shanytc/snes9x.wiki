@@ -8,8 +8,7 @@
 - [XBand](https://github.com/shanytc/snes9x/wiki/XBand)
 
 ## Barcode boy previews
-Download Barcode Boy [barcodeboy.zip](https://github.com/user-attachments/files/34225603/barcodeboy.zip)
- image suite.
+Download [Barcode Boy](https://github.com/user-attachments/files/34225603/barcodeboy.zip) images.
 
 ### To enable barcodes preview
 create a folder `barcodeboy/` next to the executable (emulator) and extract the content of the zip file
