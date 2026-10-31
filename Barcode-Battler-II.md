@@ -12,7 +12,7 @@ Download the following files:<br/>
 [battler_part1.zip](https://github.com/user-attachments/files/34221255/battler_part1.zip) <br/>
 [battler_part2.zip](https://github.com/user-attachments/files/34221283/battler_part2.zip)
 
-Barcode preview were approved by it's author Viti from https://cards.bimbiribase.xyz
+Barcode images were approved for usage by it's author Viti from https://cards.bimbiribase.xyz
 
 ### How to use the zip files
 Rename:<br/>
