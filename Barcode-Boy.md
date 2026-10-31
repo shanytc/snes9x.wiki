@@ -8,3 +8,5 @@
 - [XBand](https://github.com/shanytc/snes9x/wiki/XBand)
 
 ## Barcode boy information
+
+Download Barcode Boy [barcodes](https://github.com/user-attachments/files/34221168/barcodeboy.zip) image suite.
