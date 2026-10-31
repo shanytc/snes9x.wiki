@@ -1,6 +1,7 @@
 - [Home](https://github.com/shanytc/snes9x/wiki/)
 - [Barcode Battler II](https://github.com/shanytc/snes9x/wiki/Barcode-Battler-II)
 - [Barcode Boy](https://github.com/shanytc/snes9x/wiki/Barcode-Boy)
+- [Barcode Taisen Bardigun](https://github.com/shanytc/snes9x/wiki/Barcode-Taisen-Bardigun)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
 - Real Time Clock (You are here)
 - [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
