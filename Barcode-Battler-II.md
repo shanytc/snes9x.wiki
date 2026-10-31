@@ -60,7 +60,8 @@ Rename:<br/>
 create a folder `battler/` next to the executable (emulator) and extract the content of these files:<br/>
 
 ```bash
-├─battler/
+├─barcodes/
+├──battler/
 ├───batman/
 ├───bb1/
 ├───bb1box1/
