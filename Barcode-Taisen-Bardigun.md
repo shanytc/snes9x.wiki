@@ -30,7 +30,7 @@ To read barcodes with a camera, turn on **Enable Video Camera** and pick the cam
 Download [bardigun.zip](https://github.com/user-attachments/files/34225723/bardigun.zip) images.
 
 ### To enable barcodes preview
-create a folder `bardigun/` next to the executable (emulator) and put the card photos in it, named after each card's barcode:
+create a folder `barcodes/bardigun/` next to the executable (emulator) and put the card photos in it, named after each card's barcode:
 
 ```bash
 ├─barcodes/
