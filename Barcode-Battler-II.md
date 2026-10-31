@@ -7,5 +7,17 @@
 - [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
 - [XBand](https://github.com/shanytc/snes9x/wiki/XBand)
 
-## Barcodes preview
-To enable barcodes preview, create a folder `battler/` next to the executable (emulator) and extract the content of *this* file.
+## Barcodes previews:
+Download the following files:<br/>
+[battler_part1.zip](https://github.com/user-attachments/files/34221255/battler_part1.zip) <br/>
+[battler_part2.zip](https://github.com/user-attachments/files/34221283/battler_part2.zip)
+
+### How to use the zip files
+Rename:<br/>
+`battler_part2.zip` => battler.z01 <br/>
+`battler_part1.zip` => battler.zip
+
+### To enable barcodes preview
+create a folder `battler/` next to the executable (emulator) and extract the content of these files:<br/>
+
+
