@@ -8,6 +8,37 @@
 - [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
 - [XBand](https://github.com/shanytc/snes9x/wiki/XBand)
 
+## Barcode Battler II
+Epoch's Barcode Battler II plugs into the Super Famicom's controller port 2 through the BBII Interface. SuperSnes9x emulates both:
+
+1. Load a game that reads it (see the list below).
+2. Turn on **Input > Barcodes > Connect**. The Barcode Battler takes port 2's place, and the dialog's title reads "Barcode Battler II (Connected)".
+3. Open **Input > Barcodes > Scan Barcode...**, then type a barcode, press **Random** for a made-up one, pick a card from the list, read it from a picture, or hold it up to a camera, and press **Scan**.
+
+The code waits in the interface until the game reads it, and the screen then shows `Barcode Battler: <code> read by the game`. **Input > Barcodes > Use Last Barcode Again** swipes the last card again. The three menu items also have hotkeys, on the Barcodes tab of the hotkey settings.
+
+Some games look for the Barcode Battler only when they start; reset the game if it doesn't respond.
+
+The card list has 1,331 known barcodes from 41 card sets, and you can search it by name, set or barcode. Any 13-digit EAN-13, 12-digit UPC-A or 8-digit EAN-8 barcode works too. A code whose check digit doesn't add up can still be sent.
+
+The barcode isn't part of the recorded input, so movies and netplay don't carry it.
+
+To read barcodes with a camera, turn on **Enable Video Camera** and pick the camera in **Video > Display Configuration**.
+
+### Games that read it
+- Alice no Paint Adventure
+- The Amazing Spider-Man: Lethal Foes
+- Conveni Wars Barcode Battler Senki
+- Donald Duck no Mahou no Boushi
+- Doraemon 2: Nobita no Toys Land Daibouken
+- Doraemon 3: Nobita to Toki no Hougyoku
+- Doraemon 4: Nobita to Tsuki no Oukoku
+- Dragon Slayer: Eiyuu Densetsu II
+- Hatayama Hatch no Pro Yakyuu News! Jitsumei Ban
+- J.League Excite Stage '94
+- J.League Excite Stage '95
+- Lupin Sansei: Densetsu no Hihou o Oe!
+
 ## Barcodes previews:
 Download the following files:<br/>
 [battler_part1.zip](https://github.com/user-attachments/files/34221255/battler_part1.zip) <br/>
