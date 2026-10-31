@@ -39,6 +39,11 @@ To read barcodes with a camera, turn on **Enable Video Camera** and pick the cam
 - J.League Excite Stage '95
 - Lupin Sansei: Densetsu no Hihou o Oe!
 
+### Card sets
+The card list, and the photos below, hold Barcode Battler card series rather than games: Epoch's own sets (Barcode Battler I and II and their boxes, Conveni Wars Seiden, Barcode Fighter and more) and licensed ones such as Super Mario Kart, Super Mario World, The Legend of Zelda and Street Fighter II. They were made to be played on the Barcode Battler handheld itself; the Super Mario Kart game, for one, never reads a barcode.
+
+Any card works in any game above. The games turn a barcode's digits into their own stats, so a Super Mario Kart card scanned into Conveni Wars Barcode Battler Senki gives whatever fighter its digits make, not a Mario Kart character. Barcodes from everyday products work the same way.
+
 ## Barcodes previews:
 Download the following files:<br/>
 [battler_part1.zip](https://github.com/user-attachments/files/34221255/battler_part1.zip) <br/>
