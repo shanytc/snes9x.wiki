@@ -33,7 +33,8 @@ Download [bardigun.zip](https://github.com/user-attachments/files/34225723/bardi
 create a folder `bardigun/` next to the executable (emulator) and put the card photos in it, named after each card's barcode:
 
 ```bash
-├─bardigun/
+├─barcodes/
+├──bardigun/
 ├───4900269429252-front.jxl
 ├───4900269429252-back.jxl
 ├───4900287167419-front.jxl
