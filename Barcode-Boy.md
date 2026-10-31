@@ -38,7 +38,8 @@ Download [Barcode Boy](https://github.com/user-attachments/files/34225603/barcod
 create a folder `barcodeboy/` next to the executable (emulator) and extract the content of the zip file
 
 ```bash
-├─barcodeboy/
+├─barcodes/
+├──barcodeboy/
 ├───battle_space/
 ├───family_jockey_2/
 ├───famista_3/
