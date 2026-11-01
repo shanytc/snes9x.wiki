@@ -18,6 +18,8 @@ Sunsoft's Hissatsu Pachinko Controller is a dial for Super Famicom pachinko game
 2. Set its keys in **Input > Input Configuration**, on the **Sunsoft Pachinko** row: **Stronger**, **Weaker** and **Stop** (E, Q and W by default). Holding a key lights its part of the picture, and clicking a part of the picture edits its key. **Auto-Assign** puts Stronger and Weaker on a gamepad's shoulder buttons and Stop on A.
 3. Load the game, or reset it if it is already running.
 
+On Qt and GTK the menu is the same. The keys are in the controller settings: pick **Sunsoft Pachinko** in the controller list of Qt's Controllers settings, or in GTK's **Preferences > Joypads**.
+
 The games look for the controller only when they start, so connect it first or reset after connecting. Ganso Pachinko Ou stops at an error screen if it finds a joypad in port 2: connect the Pachinko, or leave port 2 empty.
 
 Stronger and Weaker turn the dial. A tap moves it one step, and holding a key moves it every frame after about a quarter of a second. The dial stays where you leave it, like a hand resting on the knob.
