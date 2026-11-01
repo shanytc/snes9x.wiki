@@ -26,6 +26,8 @@ The games look for the controller only when they start, so connect it first or r
 
 Stronger and Weaker turn the dial. A tap moves it one step, and holding a key moves it every frame after about a quarter of a second. The dial stays where you leave it, like a hand resting on the knob.
 
+In the controller settings, the picture shows a **POWER** gauge round the dial, from 0% each time the settings open. Hold Stronger or Weaker there to watch it fill or empty at the game's own pace: about 2.3 seconds from 0% to 100%.
+
 Balls keep launching at the dial's strength unless **Stop** is held. Ganso Pachinko Ou launches them even with the dial at rest; Pachio-kun Special 3 launches nothing until the dial is turned.
 
 Savestates, rewind, run-ahead and movies keep the dial's position. Netplay doesn't carry it.
