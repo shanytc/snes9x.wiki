@@ -67,6 +67,52 @@ The remote has 18 keys: **Power**, **Mute**, **1** to **12**, **CH +/-** and **V
 
 If you don't know which to pick, start with **Sony**: its signal is short and repeats quickly, so Mission: Impossible learns it most reliably.
 
+### Which keys to press in each game
+These lists were measured by sending every key of every maker to each game's own remote code.
+
+**Mission: Impossible.** Any key of any maker. In **LEARN SIGNALS**, press a Game Boy button first, then hold the remote key; the game stores whatever you send. Sony is the most reliable to learn.
+
+**Doraemon Memories.** Press a key when the game asks for the remote. It only acts on certain keys of each maker and ignores the others:
+
+| Maker | Keys the game acts on |
+|---|---|
+| Sony | Mute, 2, 3, 4, 5, 8, 11, 12, CH-, VOL+, VOL- |
+| Panasonic | Power, 1, 4, 5, 10, 11, 12, CH+, VOL+ |
+| Toshiba | Power, 1, 2, 3, 4, 5, 7, 12 |
+| Hitachi | Power, 4, 8, 9, 10, VOL+, VOL- |
+| Sharp | Mute, 1, 7, 8, 9, 10, 11, 12, CH+ |
+| JVC | Mute, 3, 5, 8, CH-, VOL+, VOL- |
+| Mitsubishi | Power, Mute, 1, 4, 7, 8, 9 |
+| Sanyo | Power, 1, 2, 3, 4, 5, 7 |
+| Pioneer | Power, Mute, 2, 7, 9, 10, CH+, VOL+, VOL- |
+| LG | 1, 2, 3, 4, 5, 7, CH-, VOL+, VOL- |
+| Samsung | none |
+| Philips | none |
+
+The game treats Toshiba, Hitachi, Sanyo and LG as the same kind of remote. It sees a Samsung or Philips remote but none of their keys do anything, so use one of the other makers. What each key unlocks isn't worked out yet.
+
+**Bomberman Max.** Stand on the hidden panel and hold a key when the game asks for the remote. Every key is accepted, and the key decides which of the eight hidden areas you get. The area numbers below are what the game's code computes from the signal (0 to 7); which number is which bonus game or minigame isn't worked out yet, and this hasn't been checked by playing a hidden panel stage.
+
+| Maker | Area 0 | Area 1 | Area 2 | Area 3 | Area 4 | Area 5 | Area 6 | Area 7 |
+|---|---|---|---|---|---|---|---|---|
+| Sony | Power, 8, CH+ | 7, CH- | Mute, 6, VOL- | 5, 12, VOL+ | 4, 11 | 3 | 2, 9 | 1, 10 |
+| Panasonic | 2, 10 | 3, 9 | 1, 8, 11, VOL- | 5 | Power, 12 | Mute, 6, CH+, CH- | 7, VOL+ | 4 |
+| Toshiba | 1, 4, 6 | Power, 12, VOL- | Mute, 2, 9, VOL+ | 8, CH- | 7, 10, CH+ | 5 | 11 | 3 |
+| Hitachi | 8, CH+ | 6, 10, CH-, VOL+ | Power | 7 | 1 | 2, 5, 9, VOL- | Mute, 3 | 4 |
+| Sharp | 8 | 1, 9, CH+ | 2, 10, CH- | 3, 11 | 4, 12, VOL+ | 5, VOL- | Power, 6 | Mute, 7 |
+| Sanyo | 1, 4, 6 | Power, Mute, 10 | 2, 9 | 8 | 7, CH+ | 5, VOL+ | CH-, VOL- | 3 |
+| Pioneer | 1, 4, 6, CH- | 10 | 2, 9, CH+ | 8 | 7, VOL+ | 5 | Mute, VOL- | Power, 3 |
+| LG | 1, 9, CH- | 2, 8, CH+ | Mute, 7, 10, VOL+ | Power, 4 | - | 5 | 6 | 3, VOL- |
+| Samsung | 1, 3, 10 | 7, CH+ | Power, 5, CH- | 4 | 6, 8, VOL+ | 2, 9 | Mute, VOL- | - |
+
+With a JVC or Philips remote every key gives area 1, and with Mitsubishi every key gives area 0. **Sony reaches all eight with keys 1 to 8.**
+
+**B-Daman Bakugaiden V.** Any key of any maker is read correctly. The armor depends on the key, but which key gives which armor isn't worked out yet.
+
+**Phantom Zona.** Any key of any maker starts it. What the game makes of each signal isn't worked out yet.
+
+**Robopon.** Not known yet.
+
 ### Mission: Impossible, step by step
 This turns the Game Boy into a remote that sends your chosen maker's keys.
 1. Pick a language and press **A**.
