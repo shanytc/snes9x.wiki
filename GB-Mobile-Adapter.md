@@ -52,8 +52,7 @@ The barcode readers (Barcode Boy, Barcode Taisen Bardigun) use the same port: co
    2. Connect the same way as for messages and accept the price.
    3. The map is saved in the FILE you picked.
 
-The [gbmobileadapter.zip](https://github.com/user-attachments/files/35402443/gbmobileadapter.zip) has the server configuration, maps 1001, 1002, 1003, 1004 and 1006..etc see below the folder structure.
-
+The [gbmobileadapter.zip](https://github.com/user-attachments/files/35402837/gbmobileadapter.zip) has the server configuration, maps 1001, 1002, 1003, 1004 and 1006..etc see below the folder structure.
 
 ### Server files
 **Emulation > Game Boy Link > Mobile Adapter GB > Open Server Folder** creates the server folder and opens it.
