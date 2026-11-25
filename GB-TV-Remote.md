@@ -15,7 +15,7 @@
 A few Game Boy Color games use the console's infrared port with an ordinary household TV remote: you aim the remote at the Game Boy and press a button, and the game reacts to the signal. One game goes the other way and turns the Game Boy into a remote.
 
 SuperSnes9x has a virtual TV remote, and the TV that belongs to it:
-- **The remote** is aimed at player 1's Game Boy Color. It sends the real signal of the maker you pick, so games that check which maker and which key they received get the right answer.
+- **The remote** is aimed at player 1's Game Boy Color, and at its cartridge's infrared window if the cartridge has one. It sends the real signal of the maker you pick, so games that check which maker and which key they received get the right answer.
 - **The TV** watches the Game Boy's own infrared LED. When a game sends a remote signal, the TV shows what it received as a message on screen, for example `TV: Sony: VOL+`.
 - **No second player and no link session** are needed.
 
@@ -30,8 +30,8 @@ The TV remote is in the Windows version only.
 | Bomberman Max (all versions) | In stages whose mission is **Step on the Hidden Panel**, standing on the panel asks for a remote. The signal picks one of eight hidden areas (bonus games and minigames) | **The game reads all 12 makers correctly.** Tested on the game's remote code directly, not yet by playing a hidden panel stage |
 | B-Daman Bakugaiden V - Final Mega Tune (Japan) | Armor from a remote's signal | **The game reads all 12 makers correctly.** Tested on the game's remote code directly; where it's used in the story isn't written up yet |
 | Doraemon Memories - Nobita no Omoide Daibouken (Japan) | Unlocks things depending on the remote's maker and key | **The game recognises all 12 makers and the right key.** Tested on the game's remote scene directly; the steps to reach it in normal play aren't written up yet |
-| Phantom Zona / Kaijin Zona (Japan) | Any infrared source, such as a remote, makes new riddles | Not tested yet |
-| Robopon Sun, Star and Moon | A remote aimed at the **cartridge's** own infrared window boosts a Robopon or opens a chest | **Not supported yet.** The virtual remote reaches the Game Boy Color's port only, not a cartridge's sensor |
+| Phantom Zona / Kaijin Zona (Japan) | Any infrared source, such as a remote, makes new riddles | **The game detects the remote and samples its signal.** Tested on the game's infrared code directly; the menu steps aren't written up yet |
+| Robopon Sun, Star and Moon (Robot Poncots in Japan) | A remote aimed at the **cartridge's** own infrared window boosts a Robopon or opens a chest | **The cartridge's sensor sees the remote.** Tested on Robopon Sun's wait-for-light code directly. Where the game uses it isn't tested, and the English version may not have the feature |
 
 "Tested on the game's remote code directly" means the game's own receive routine was run from the title screen and its result checked: it decoded the exact address and key bytes the remote sent, for every maker. It doesn't yet cover getting to that point by playing.
 
@@ -90,7 +90,7 @@ These steps come from the game's descriptions online and haven't been played thr
 - A real remote doesn't send a solid flash: it sends bursts of a 36-40 kHz carrier. The virtual remote does the same, with each maker's real timings and the key codes from the public [irdb](https://github.com/probonopd/irdb) tables.
 - The Game Boy Color's sensor is a plain light sensor, so it sees the carrier's individual pulses. The games are written for that: they treat short dark gaps as part of a burst, or count how often the sensor sees light during one.
 - The TV does what a real TV's receiver does: it finds the bursts in the Game Boy's LED output, measures them, and matches them to a maker's format and key. Light that isn't a remote's carrier, such as another Game Boy's infrared, is ignored.
-- The remote only reaches player 1's console.
+- The remote only reaches player 1's console: its infrared port, and the window on a Hudson cartridge that has its own sensor (Robopon).
 
 ### Credits
 - Key codes: the [irdb](https://github.com/probonopd/irdb) remote control database.
