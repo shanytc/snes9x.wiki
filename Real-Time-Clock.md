@@ -3,6 +3,7 @@
 - [Barcode Boy](https://github.com/shanytc/snes9x/wiki/Barcode-Boy)
 - [Barcode Taisen Bardigun](https://github.com/shanytc/snes9x/wiki/Barcode-Taisen-Bardigun)
 - [GB Mobile Adapter](https://github.com/shanytc/snes9x/wiki/GB-Mobile-Adapter)
+- [GB TV Remote](https://github.com/shanytc/snes9x/wiki/GB-TV-Remote)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
 - Real Time Clock (You are here)
 - [Sunsoft Pachinko](https://github.com/shanytc/snes9x/wiki/Sunsoft-Pachinko)

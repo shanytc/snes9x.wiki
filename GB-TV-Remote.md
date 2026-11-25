@@ -1,0 +1,89 @@
+- [Home](https://github.com/shanytc/snes9x/wiki/)
+- [Barcode Battler II](https://github.com/shanytc/snes9x/wiki/Barcode-Battler-II)
+- [Barcode Boy](https://github.com/shanytc/snes9x/wiki/Barcode-Boy)
+- [Barcode Taisen Bardigun](https://github.com/shanytc/snes9x/wiki/Barcode-Taisen-Bardigun)
+- [GB Mobile Adapter](https://github.com/shanytc/snes9x/wiki/GB-Mobile-Adapter)
+- GB TV Remote (You are here)
+- [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
+- [Real Time Clock](https://github.com/shanytc/snes9x/wiki/Real-Time-Clock)
+- [Sunsoft Pachinko](https://github.com/shanytc/snes9x/wiki/Sunsoft-Pachinko)
+- [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
+- [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
+- [XBand](https://github.com/shanytc/snes9x/wiki/XBand)
+
+## GB TV Remote
+A few Game Boy Color games use the console's infrared port with an ordinary household TV remote: you aim the remote at the Game Boy and press a button, and the game reacts to the signal. One game goes the other way and turns the Game Boy into a remote.
+
+SuperSnes9x has a virtual TV remote, and the TV that belongs to it:
+- **The remote** is aimed at player 1's Game Boy Color. It sends the real signal of the maker you pick, so games that check which maker and which key they received get the right answer.
+- **The TV** watches the Game Boy's own infrared LED. When a game sends a remote signal, the TV shows what it received as a message on screen, for example `TV: Sony: VOL+`.
+- **No second player and no link session** are needed.
+
+<img src="https://raw.githubusercontent.com/wiki/shanytc/snes9x/images/tv_remote.png" alt="The TV remote in Input Configuration" width="200"/>
+
+The TV remote is in the Windows version only.
+
+### Games
+| Game | What the remote does in it | Status |
+|---|---|---|
+| Mission: Impossible | The Agent Action Kit's **Remote Control** learns a remote's keys and sends them back, turning the Game Boy into a remote | **Works.** Tested with all 12 makers: the game learns a key, sends it, and the TV names it |
+| Doraemon Memories - Nobita no Omoide Daibouken (Japan) | Unlocks things depending on the remote's maker and key | **The game recognises all 12 makers and the right key.** Tested on the game's remote scene directly; the steps to reach it in normal play aren't written up yet |
+| B-Daman Bakugaiden V - Final Mega Tune (Japan) | Armor from a remote's signal | Not tested yet |
+| Bomberman Max (all versions) | Bonus stages | Not tested yet |
+| Jisedai Begoma Battle Beyblade (Japan) | Uses the same remote code as the two games above | Not tested yet |
+| Pocket Family GB 2 (Japan) | Uses the same remote code as the three games above | Not tested yet |
+
+The four untested games only reach their remote screen after some progress in the story. They share one piece of code for reading the remote, which records the raw signal without checking the maker.
+
+Chee-Chai Alien also uses the infrared sensor, but it looks for lamp light, not a remote. The TV remote doesn't cover it.
+
+### Setup
+1. Load the game. It has to run in Game Boy Color mode: set **Emulation > Game Boy Model** to **Game Boy Color** or **Automatic**.
+2. Pick the remote's maker in **Input > TV Remote**. **None** puts the remote and the TV away. The choice is remembered.
+3. Give the remote's keys some keyboard keys or gamepad buttons. No keys are assigned at first. There are two places, and you can use either or both:
+   - **Input > Input Configuration**: pick **TV Remote** in the controller list. The remote's picture appears; click a key on it, then press the key or button you want. The **Maker** list is on the same row.
+   - **Input > Customize Hotkeys**: the **TV Remote** tab has one hotkey per remote key.
+4. In the game, go to the screen that waits for the remote and hold one of your keys. A held key repeats, like a real remote.
+
+The remote has 18 keys: **Power**, **Mute**, **1** to **12**, **CH +/-** and **VOL +/-**. Japanese TV remotes have channel keys 1-12 where others have 0-9. On a remote without 11 and 12, key **10** sends that remote's **0**.
+
+### Makers
+| Maker | Signal format | Keys 11 and 12 |
+|---|---|---|
+| Sony | SIRC, 12 bits | yes |
+| Panasonic | Kaseikyo (AEHA), 48 bits | yes |
+| Toshiba | NEC | yes |
+| Sharp | Sharp, 15 bits | yes |
+| Hitachi | NEC | no |
+| JVC | JVC, 16 bits | no |
+| Mitsubishi | Mitsubishi, 16 bits | no |
+| Sanyo | NEC | no |
+| Pioneer | NEC at 40 kHz | no |
+| LG | NEC | no |
+| Samsung | NEC with a short leader | no |
+| Philips | RC-5 | no |
+
+If you don't know which to pick, start with **Sony**: its signal is short and repeats quickly, so Mission: Impossible learns it most reliably.
+
+### Mission: Impossible, step by step
+This turns the Game Boy into a remote that sends your chosen maker's keys.
+1. Pick a language and press **A**.
+2. On the main menu press **RIGHT** to the laptop icon and press **A**.
+3. Pick **REMOTE CONTROL** and press **A**, then pick the TV icon and press **A**.
+4. **Learn:** pick **LEARN SIGNALS** and press **A**.
+   1. Press the Game Boy button you want to teach (the D-pad, A or B). It lights up on the drawing.
+   2. Hold a key on the TV remote for about half a second.
+   3. Repeat for other buttons, then press **START** to leave.
+5. **Send:** pick **SEND SIGNALS** and press **A**, then press a button you taught. The message `TV: Sony: VOL+` (your maker and key) appears.
+
+If the TV shows `unknown remote signal`, the game recorded the signal badly. Learn that button again. This happens on a real Game Boy too: the game can't hear the remote for a moment after each screen refresh, and a press that starts there loses the beginning of the signal.
+
+### How it works
+- A real remote doesn't send a solid flash: it sends bursts of a 36-40 kHz carrier. The virtual remote does the same, with each maker's real timings and the key codes from the public [irdb](https://github.com/probonopd/irdb) tables.
+- The Game Boy Color's sensor is a plain light sensor, so it sees the carrier's individual pulses. The games are written for that: they treat short dark gaps as part of a burst, or count how often the sensor sees light during one.
+- The TV does what a real TV's receiver does: it finds the bursts in the Game Boy's LED output, measures them, and matches them to a maker's format and key. Light that isn't a remote's carrier, such as another Game Boy's infrared, is ignored.
+- The remote only reaches player 1's console.
+
+### Credits
+- Key codes: the [irdb](https://github.com/probonopd/irdb) remote control database.
+- [Shonumi's article](https://shonumi.github.io/articles/art11.html) on Game Boy Color infrared, and the game list in [Dan Docs](https://shonumi.github.io/dandocs.html).
