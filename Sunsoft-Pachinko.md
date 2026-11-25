@@ -2,6 +2,7 @@
 - [Barcode Battler II](https://github.com/shanytc/snes9x/wiki/Barcode-Battler-II)
 - [Barcode Boy](https://github.com/shanytc/snes9x/wiki/Barcode-Boy)
 - [Barcode Taisen Bardigun](https://github.com/shanytc/snes9x/wiki/Barcode-Taisen-Bardigun)
+- [GB Mobile Adapter](https://github.com/shanytc/snes9x/wiki/GB-Mobile-Adapter)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
 - [Real Time Clock](https://github.com/shanytc/snes9x/wiki/Real-Time-Clock)
 - Sunsoft Pachinko (You are here)
