@@ -26,16 +26,18 @@ The TV remote is in the Windows version only.
 ### Games
 | Game | What the remote does in it | Status |
 |---|---|---|
-| Mission: Impossible | The Agent Action Kit's **Remote Control** learns a remote's keys and sends them back, turning the Game Boy into a remote | **Works.** Tested with all 12 makers: the game learns a key, sends it, and the TV names it |
+| Mission: Impossible | The Agent Action Kit's **Remote Control** learns a remote's keys and sends them back, turning the Game Boy into a remote | **Works.** Played through its menus with all 12 makers: the game learns a key, sends it, and the TV names it |
+| Bomberman Max (all versions) | In stages whose mission is **Step on the Hidden Panel**, standing on the panel asks for a remote. The signal picks one of eight hidden areas (bonus games and minigames) | **The game reads all 12 makers correctly.** Tested on the game's remote code directly, not yet by playing a hidden panel stage |
+| B-Daman Bakugaiden V - Final Mega Tune (Japan) | Armor from a remote's signal | **The game reads all 12 makers correctly.** Tested on the game's remote code directly; where it's used in the story isn't written up yet |
 | Doraemon Memories - Nobita no Omoide Daibouken (Japan) | Unlocks things depending on the remote's maker and key | **The game recognises all 12 makers and the right key.** Tested on the game's remote scene directly; the steps to reach it in normal play aren't written up yet |
-| B-Daman Bakugaiden V - Final Mega Tune (Japan) | Armor from a remote's signal | Not tested yet |
-| Bomberman Max (all versions) | Bonus stages | Not tested yet |
-| Jisedai Begoma Battle Beyblade (Japan) | Uses the same remote code as the two games above | Not tested yet |
-| Pocket Family GB 2 (Japan) | Uses the same remote code as the three games above | Not tested yet |
+| Phantom Zona / Kaijin Zona (Japan) | Any infrared source, such as a remote, makes new riddles | Not tested yet |
+| Robopon Sun, Star and Moon | A remote aimed at the **cartridge's** own infrared window boosts a Robopon or opens a chest | **Not supported yet.** The virtual remote reaches the Game Boy Color's port only, not a cartridge's sensor |
 
-The four untested games only reach their remote screen after some progress in the story. They share one piece of code for reading the remote, which records the raw signal without checking the maker.
+"Tested on the game's remote code directly" means the game's own receive routine was run from the title screen and its result checked: it decoded the exact address and key bytes the remote sent, for every maker. It doesn't yet cover getting to that point by playing.
 
-Chee-Chai Alien also uses the infrared sensor, but it looks for lamp light, not a remote. The TV remote doesn't cover it.
+Two more games use the infrared sensor but not a remote, so the TV remote doesn't cover them:
+- **Chee-Chai Alien** looks for lamp light.
+- **Zok Zok Heroes** reads its own toy, the Full Changer.
 
 ### Setup
 1. Load the game. It has to run in Game Boy Color mode: set **Emulation > Game Boy Model** to **Game Boy Color** or **Automatic**.
@@ -78,6 +80,12 @@ This turns the Game Boy into a remote that sends your chosen maker's keys.
 
 If the TV shows `unknown remote signal`, the game recorded the signal badly. Learn that button again. This happens on a real Game Boy too: the game can't hear the remote for a moment after each screen refresh, and a press that starts there loses the beginning of the signal.
 
+### Bomberman Max, hidden panels
+These steps come from the game's descriptions online and haven't been played through here yet.
+1. Play a stage whose mission is **Step on the Hidden Panel** and find the panel.
+2. Stand on it. The game pauses and asks you to aim a remote at the Game Boy.
+3. Hold a key on the TV remote. The game takes you to one of eight hidden areas; which one depends on the signal, so try other keys or makers for the others.
+
 ### How it works
 - A real remote doesn't send a solid flash: it sends bursts of a 36-40 kHz carrier. The virtual remote does the same, with each maker's real timings and the key codes from the public [irdb](https://github.com/probonopd/irdb) tables.
 - The Game Boy Color's sensor is a plain light sensor, so it sees the carrier's individual pulses. The games are written for that: they treat short dark gaps as part of a burst, or count how often the sensor sees light during one.
@@ -87,3 +95,4 @@ If the TV shows `unknown remote signal`, the game recorded the signal badly. Lea
 ### Credits
 - Key codes: the [irdb](https://github.com/probonopd/irdb) remote control database.
 - [Shonumi's article](https://shonumi.github.io/articles/art11.html) on Game Boy Color infrared, and the game list in [Dan Docs](https://shonumi.github.io/dandocs.html).
+- Bomberman Max's hidden panels: [Bomberpedia](https://bomberpedia.shoutwiki.com/wiki/List_of_Hidden_Areas_in_Bomberman_MAX).
