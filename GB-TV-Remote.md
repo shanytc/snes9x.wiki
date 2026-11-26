@@ -19,8 +19,6 @@ SuperSnes9x has a virtual TV remote, and the TV that belongs to it:
 - **The TV** watches the Game Boy's own infrared LED. When a game sends a remote signal, the TV shows what it received as a message on screen, for example `TV: Sony: VOL+`.
 - **No second player and no link session** are needed.
 
-<img src="https://raw.githubusercontent.com/wiki/shanytc/snes9x/images/tv_remote.png" alt="The TV remote" width="200"/>
-
 The TV remote is in the Windows version only.
 
 ### Games
