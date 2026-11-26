@@ -19,7 +19,7 @@ SuperSnes9x has a virtual TV remote, and the TV that belongs to it:
 - **The TV** watches the Game Boy's own infrared LED. When a game sends a remote signal, the TV shows what it received as a message on screen, for example `TV: Sony: VOL+`.
 - **No second player and no link session** are needed.
 
-<img src="https://raw.githubusercontent.com/wiki/shanytc/snes9x/images/tv_remote.png" alt="The TV remote in Input Configuration" width="200"/>
+<img src="https://raw.githubusercontent.com/wiki/shanytc/snes9x/images/tv_remote.png" alt="The TV remote" width="200"/>
 
 The TV remote is in the Windows version only.
 
@@ -42,9 +42,7 @@ Two more games use the infrared sensor but not a remote, so the TV remote doesn'
 ### Setup
 1. Load the game. It has to run in Game Boy Color mode: set **Emulation > Game Boy Model** to **Game Boy Color** or **Automatic**.
 2. Pick the remote's maker in **Input > TV Remote**. **None** puts the remote and the TV away. The choice is remembered.
-3. Give the remote's keys some keyboard keys or gamepad buttons. No keys are assigned at first. There are two places, and you can use either or both:
-   - **Input > Input Configuration**: pick **TV Remote** in the controller list. The remote's picture appears; click a key on it, then press the key or button you want. The **Maker** list is on the same row.
-   - **Input > Customize Hotkeys**: the **TV Remote** tab has one hotkey per remote key.
+3. Give the remote's keys some keyboard keys or gamepad buttons in **Input > Customize Hotkeys**: the **TV Remote** tab has one hotkey per remote key. No keys are assigned at first.
 4. In the game, go to the screen that waits for the remote and hold one of your keys. A held key repeats, like a real remote.
 
 The remote has 18 keys: **Power**, **Mute**, **1** to **12**, **CH +/-** and **VOL +/-**. Japanese TV remotes have channel keys 1-12 where others have 0-9. On a remote without 11 and 12, key **10** sends that remote's **0**.
