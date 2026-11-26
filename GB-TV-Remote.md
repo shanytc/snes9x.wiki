@@ -27,13 +27,13 @@ The TV remote is in the Windows version only.
 | Game | What the remote does in it | Status |
 |---|---|---|
 | Mission: Impossible | The Agent Action Kit's **Remote Control** learns a remote's keys and sends them back, turning the Game Boy into a remote | **Works.** Played through its menus with all 12 makers: the game learns a key, sends it, and the TV names it |
-| Bomberman Max (all versions) | In stages whose mission is **Step on the Hidden Panel**, standing on the panel asks for a remote. The signal picks one of eight hidden areas (bonus games and minigames) | **The game reads all 12 makers correctly.** Tested on the game's remote code directly, not yet by playing a hidden panel stage |
-| B-Daman Bakugaiden V - Final Mega Tune (Japan) | Armor from a remote's signal | **The game reads all 12 makers correctly.** Tested on the game's remote code directly; where it's used in the story isn't written up yet |
-| Doraemon Memories - Nobita no Omoide Daibouken (Japan) | Unlocks things depending on the remote's maker and key | **The game recognises all 12 makers and the right key.** Tested on the game's remote scene directly; the steps to reach it in normal play aren't written up yet |
-| Phantom Zona / Kaijin Zona (Japan) | Any infrared source, such as a remote, makes new riddles | **The game detects the remote and samples its signal.** Tested on the game's infrared code directly; the menu steps aren't written up yet |
-| Robopon Sun, Star and Moon (Robot Poncots in Japan) | A remote aimed at the **cartridge's** own infrared window boosts a Robopon or opens a chest | **The cartridge's sensor sees the remote.** Tested on Robopon Sun's wait-for-light code directly. Where the game uses it isn't tested, and the English version may not have the feature |
+| Doraemon Memories - Nobita no Omoide Daibouken (Japan) | The red booth on the stage map opens an **Infrared Input** screen. A key changes the order of a stage's areas, makes a hidden item visible in a stage, or adds a new spot to the map | **Works.** Played from a new game with every key of all 12 makers |
+| Bomberman Max | In a stage whose mission is **Step on the tile to go to the Hidden Area!**, the tile asks for a remote. The key picks one of eight hidden games | **Works.** Played in stage 1-14 of Blue Champion (USA) with every key of all 12 makers. The stage was reached with a memory edit, not by clearing the stages before it. The other versions weren't played |
+| B-Daman Bakugaiden V - Final Mega Tune (Japan) | **リモコン** (Remote Control) in the base menu gives an armor or an item for the signal | **Works.** Played from a new game with every key of all 12 makers |
+| Phantom Zona / Kaijin Zona (Japan) | Any infrared source, such as a remote, makes new riddles | **Not reached by playing yet.** A new game's main menu only has Adventure Mode, and the infrared screen is in a menu that isn't open yet. Run directly, the game's infrared code does detect the remote and sample its signal |
+| Robopon Sun, Star and Moon (Robot Poncots in Japan) | A remote aimed at the **cartridge's** own infrared window boosts a Robopon or opens a chest | **Not reached by playing yet.** Run directly, Robopon Sun's wait-for-light code sees the remote through the cartridge's sensor. Where the game uses it isn't known, and the English version may not have the feature |
 
-"Tested on the game's remote code directly" means the game's own receive routine was run from the title screen and its result checked: it decoded the exact address and key bytes the remote sent, for every maker. It doesn't yet cover getting to that point by playing.
+"Played" means the game was started normally and driven with button presses to the screen that asks for the remote, and the remote key was pressed there. "Run directly" means only the game's own receive routine was run from the title screen; it doesn't cover getting to that point by playing.
 
 Two more games use the infrared sensor but not a remote, so the TV remote doesn't cover them:
 - **Chee-Chai Alien** looks for lamp light.
@@ -68,32 +68,36 @@ The remote has 18 keys: **Power**, **Mute**, **1** to **12**, **CH +/-** and **V
 If you don't know which to pick, start with **Sony**: its signal is short and repeats quickly, so Mission: Impossible learns it most reliably.
 
 ### Which keys to press in each game
-These lists were measured by sending every key of every maker to each game's own remote code.
+Every list below was measured by playing: the game was at its remote screen and each key of each maker was pressed there.
 
 **Mission: Impossible.** Any key of any maker. In **LEARN SIGNALS**, press a Game Boy button first, then hold the remote key; the game stores whatever you send. Sony is the most reliable to learn.
 
-**Doraemon Memories.** Press a key when the game asks for the remote. It only acts on certain keys of each maker and ignores the others:
+**Doraemon Memories.** Each key does one thing, and Doraemon says which:
 
-| Maker | Keys the game acts on |
-|---|---|
-| Sony | Mute, 2, 3, 4, 5, 8, 11, 12, CH-, VOL+, VOL- |
-| Panasonic | Power, 1, 4, 5, 10, 11, 12, CH+, VOL+ |
-| Toshiba | Power, 1, 2, 3, 4, 5, 7, 12 |
-| Hitachi | Power, 4, 8, 9, 10, VOL+, VOL- |
-| Sharp | Mute, 1, 7, 8, 9, 10, 11, 12, CH+ |
-| JVC | Mute, 3, 5, 8, CH-, VOL+, VOL- |
-| Mitsubishi | Power, Mute, 1, 4, 7, 8, 9 |
-| Sanyo | Power, 1, 2, 3, 4, 5, 7 |
-| Pioneer | Power, Mute, 2, 7, 9, 10, CH+, VOL+, VOL- |
-| LG | 1, 2, 3, 4, 5, 7, CH-, VOL+, VOL- |
-| Samsung | none |
-| Philips | none |
+| Maker | Stage 1 route | Stage 2 route | Stage 3 route | Stage 4 route | New spot on the map | Hidden item, Stage 1 Area 1 | Hidden item, Stage 3 Area 3 | Hidden item, Stage 4 Area 2 |
+|---|---|---|---|---|---|---|---|---|
+| Sony | 2, CH- | 3, VOL+ | 4, VOL- | Mute, 5 | - | 11 | 12 | 8 |
+| Panasonic | Power | 1, VOL+ | 4 | 5, CH+ | 10 | 11 | 12 | - |
+| Toshiba | 1 | - | 3 | 5 | 4 | Power, 2 | 7 | - |
+| Hitachi | - | - | - | 9, VOL- | 8 | VOL+ | Power | - |
+| Sharp | 1, CH+ | Mute, 7 | 8 | 9 | 12 | 10 | 11 | - |
+| JVC | Mute, 5, VOL+ | - | - | - | 8, CH- | 3 | - | VOL- |
+| Mitsubishi | Power, 1, 9 | - | - | - | Mute, 7 | 4 | 8 | - |
+| Sanyo | 1 | - | 3 | 5 | 4 | Power, 2 | 7 | - |
+| Pioneer | 10, CH+ | - | Power | - | Mute, 9 | - | VOL- | 2 |
+| LG | 1, CH- | - | 3, VOL- | 5 | 4 | 2, VOL+ | 7 | - |
+| Samsung | - | - | - | - | - | - | - | - |
+| Philips | - | - | - | - | - | - | - | - |
 
-The game treats Toshiba, Hitachi, Sanyo and LG as the same kind of remote. It sees a Samsung or Philips remote but none of their keys do anything, so use one of the other makers. What each key unlocks isn't worked out yet.
+- **Stage route**: "ステージ１の すすみかたがかわったよ" (the way Stage 1 goes has changed). The stage's areas come in a different order.
+- **New spot on the map**: "ステージセレクトに なにかあるかな" (is there something on the stage select?). A new place appears at the bottom left of the stage map.
+- **Hidden item**: "ステージ１のエリア１に かくれたものが みえるようになったよ" (a hidden thing in Stage 1 Area 1 can now be seen).
+- Any other key, a Samsung or Philips remote, or a key whose change is already made: "なにもないみたいだよ" (looks like nothing).
+- A stage's route key only answers once that stage is open. In a new game only Stage 1 is, so the Stage 2 to 4 keys say "nothing" there; their columns were measured with the stages marked open by a memory edit.
 
-**Bomberman Max.** Stand on the hidden panel and hold a key when the game asks for the remote. Every key is accepted, and the key decides which of the eight hidden areas you get. The area numbers below are what the game's code computes from the signal (0 to 7); which number is which bonus game or minigame isn't worked out yet, and this hasn't been checked by playing a hidden panel stage.
+**Bomberman Max.** Every key is accepted, and the key decides which hidden game opens:
 
-| Maker | Area 0 | Area 1 | Area 2 | Area 3 | Area 4 | Area 5 | Area 6 | Area 7 |
+| Maker | Bonus Game | Slot Game | Kick Game | Warp Game | Match Game | Flag Game | By Chance Game | Silhouette Quiz |
 |---|---|---|---|---|---|---|---|---|
 | Sony | Power, 8, CH+ | 7, CH- | Mute, 6, VOL- | 5, 12, VOL+ | 4, 11 | 3 | 2, 9 | 1, 10 |
 | Panasonic | 2, 10 | 3, 9 | 1, 8, 11, VOL- | 5 | Power, 12 | Mute, 6, CH+, CH- | 7, VOL+ | 4 |
@@ -105,11 +109,18 @@ The game treats Toshiba, Hitachi, Sanyo and LG as the same kind of remote. It se
 | LG | 1, 9, CH- | 2, 8, CH+ | Mute, 7, 10, VOL+ | Power, 4 | - | 5 | 6 | 3, VOL- |
 | Samsung | 1, 3, 10 | 7, CH+ | Power, 5, CH- | 4 | 6, 8, VOL+ | 2, 9 | Mute, VOL- | - |
 
-With a JVC or Philips remote every key gives area 1, and with Mitsubishi every key gives area 0. **Sony reaches all eight with keys 1 to 8.**
+With a JVC or Philips remote every key opens the Slot Game, and with Mitsubishi every key opens the Bonus Game. **Sony reaches all eight with keys 1 to 8.**
 
-**B-Daman Bakugaiden V.** Any key of any maker is read correctly. The armor depends on the key, but which key gives which armor isn't worked out yet.
+**B-Daman Bakugaiden V.** Each kind of remote gives its own item, and a few keys give something else. These are what the first signal of a new game gives:
 
-**Phantom Zona.** Any key of any maker starts it. What the game makes of each signal isn't worked out yet.
+| Maker | Every key gives | Except |
+|---|---|---|
+| Sony | コウモリロン (Koumoriron) | **1**: みのはち (Minohachi). **6**: ホワイトブロス (White Bros) |
+| Sharp | トリケラロン (Triceraron) | **4**: つばさすざく (Tsubasa Suzaku). **5**: はなこ (Hanako) |
+| Mitsubishi, Philips | トリケラロン (Triceraron) | - |
+| Panasonic, Toshiba, Hitachi, JVC, Sanyo, Pioneer, LG, Samsung | アルマジロン (Armadillon) | - |
+
+**Phantom Zona.** Not played to its infrared screen yet.
 
 **Robopon.** Not known yet.
 
@@ -126,11 +137,31 @@ This turns the Game Boy into a remote that sends your chosen maker's keys.
 
 If the TV shows `unknown remote signal`, the game recorded the signal badly. Learn that button again. This happens on a real Game Boy too: the game can't hear the remote for a moment after each screen refresh, and a press that starts there loses the beginning of the signal.
 
-### Bomberman Max, hidden panels
-These steps come from the game's descriptions online and haven't been played through here yet.
-1. Play a stage whose mission is **Step on the Hidden Panel** and find the panel.
-2. Stand on it. The game pauses and asks you to aim a remote at the Game Boy.
-3. Hold a key on the TV remote. The game takes you to one of eight hidden areas; which one depends on the signal, so try other keys or makers for the others.
+### Doraemon Memories, step by step
+1. On the title screen press **START**, then **A** on **ゲームスタート** (Game Start).
+2. Press **A** through the opening story. It ends on the stage map, with Doraemon at the left.
+3. Press **RIGHT** twice to the red booth and press **A**. The **せきがいせん にゅうりょく** (Infrared Input) screen opens.
+4. Press **A**. Doraemon says **じゅしんちゅう** (receiving).
+5. Hold a key on the TV remote. Doraemon says **いま、じゅしんしたよ** (received it).
+6. Press **A** to read what the key did, and keep pressing **A** until the instructions come back.
+7. Repeat from step 4 for another key, or press **B** to return to the map.
+
+### Bomberman Max, step by step
+Played in stage 1-14 of Blue Champion (USA). The stage itself was reached with a memory edit, and Bomberman was put next to the tile the same way because an enemy guards the last corridor; stepping on the tile and everything after it was played.
+1. Play a stage whose briefing says **Step on the tile to go to the Hidden Area!** In Blue Champion the first one is stage 1-14.
+2. Walk onto the tile. In 1-14 it is in the walled room at the lower right of the stage.
+3. The game asks **Start remote control input?** Pick **Selected** and press **A**.
+4. The game says **Turn the remote control to the Game Boy and Press any button!** Hold a key on the TV remote.
+5. The hidden game for that key opens, starting with its instructions.
+
+### B-Daman Bakugaiden V, step by step
+1. On the title screen press **START**. In the start menu press **DOWN** and **A** for **はじめから** (new game).
+2. Enter a name: **A** picks a letter, then move to **END** and press **A**. Press **A** on a face.
+3. Press **A** through the opening story until Dr. Graybon's menu appears.
+4. Press **DOWN** five times to **リモコン** (Remote Control) and press **A**. The **リモコンモード** screen opens.
+5. Press **A** through the explanation, and **A** on **はい** (yes) when it asks you to face the remote and the Game Boy Color to each other.
+6. While it says **リモコンからの しんごうを まっています** (waiting for the remote's signal), hold a key on the TV remote.
+7. The game shows what you got and saves. Pick **はい** to receive another signal.
 
 ### How it works
 - A real remote doesn't send a solid flash: it sends bursts of a 36-40 kHz carrier. The virtual remote does the same, with each maker's real timings and the key codes from the public [irdb](https://github.com/probonopd/irdb) tables.
