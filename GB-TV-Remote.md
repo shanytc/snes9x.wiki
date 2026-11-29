@@ -28,14 +28,13 @@ The TV remote is in the Windows version only.
 | Doraemon Memories - Nobita no Omoide Daibouken (Japan) | The red booth on the stage map opens an **Infrared Input** screen. A key changes the order of a stage's areas, makes a hidden item visible in a stage, or adds a new spot to the map | **Works.** Played from a new game with every key of all 12 makers |
 | Bomberman Max | In a stage whose mission is **Step on the tile to go to the Hidden Area!**, the tile asks for a remote. The key picks one of eight hidden games | **Works.** Played in stage 1-14 of Blue Champion (USA) with every key of all 12 makers. The stage was reached with a memory edit, not by clearing the stages before it. The other versions weren't played |
 | B-Daman Bakugaiden V - Final Mega Tune (Japan) | **リモコン** (Remote Control) in the base menu gives an armor or an item for the signal | **Works.** Played from a new game with every key of all 12 makers |
+| Chee-Chai Alien (Japan) | You catch Chaliens by aiming the Game Boy at a light. The game was made for lamp light, but a remote's light counts too: hold a key and the game finds an alien | **Works.** Played from a new game: Chaliens caught with all 12 makers and with **Auto**. With no key held, nothing is found |
 | Phantom Zona / Kaijin Zona (Japan) | Any infrared source, such as a remote, makes new riddles | **Not reached by playing yet.** A new game's main menu only has Adventure Mode, and the infrared screen is in a menu that isn't open yet. Run directly, the game's infrared code does detect the remote and sample its signal |
 | Robopon Sun, Star and Moon (Robot Poncots in Japan) | A remote aimed at the **cartridge's** own infrared window boosts a Robopon or opens a chest | **Not reached by playing yet.** Run directly, Robopon Sun's wait-for-light code sees the remote through the cartridge's sensor. Where the game uses it isn't known, and the English version may not have the feature |
 
 "Played" means the game was started normally and driven with button presses to the screen that asks for the remote, and the remote key was pressed there. "Run directly" means only the game's own receive routine was run from the title screen; it doesn't cover getting to that point by playing.
 
-Two more games use the infrared sensor but not a remote, so the TV remote doesn't cover them:
-- **Chee-Chai Alien** looks for lamp light.
-- **Zok Zok Heroes** reads its own toy, the Full Changer.
+One more game uses the infrared sensor but not a remote, so the TV remote doesn't cover it: **Zok Zok Heroes** reads its own toy, the Full Changer.
 
 ### Setup
 1. Load the game. It has to run in Game Boy Color mode: set **Emulation > Game Boy Model** to **Game Boy Color** or **Automatic**.
@@ -116,6 +115,21 @@ With a JVC or Philips remote every key opens the Slot Game, and with Mitsubishi 
 | Mitsubishi, Philips | トリケラロン (Triceraron) | - |
 | Panasonic, Toshiba, Hitachi, JVC, Sanyo, Pioneer, LG, Samsung | アルマジロン (Armadillon) | - |
 
+**Chee-Chai Alien.** Any key of any maker. The game only measures how much light it sees and shows it as a percentage before the catch. With **Power** held:
+
+| Maker | Light shown |
+|---|---|
+| Pioneer | 70% |
+| Sony (also what **Auto** picks) | 61% |
+| Samsung | 60% |
+| JVC | 59% |
+| Mitsubishi | 56% |
+| Panasonic | 50% |
+| Philips | 25% |
+| Toshiba, Hitachi, Sharp, Sanyo, LG | 12% |
+
+The last five are low because a held key on those remotes sends only a short repeat signal. Every maker caught a Chalien, including at 12%.
+
 **Phantom Zona.** Not played to its infrared screen yet.
 
 **Robopon.** Not known yet.
@@ -158,6 +172,14 @@ Played in stage 1-14 of Blue Champion (USA). The stage itself was reached with a
 5. Press **A** through the explanation, and **A** on **はい** (yes) when it asks you to face the remote and the Game Boy Color to each other.
 6. While it says **リモコンからの しんごうを まっています** (waiting for the remote's signal), hold a key on the TV remote.
 7. The game shows what you got and saves. Pick **はい** to receive another signal.
+
+### Chee-Chai Alien, step by step
+1. On the title screen press **A** on **はじめる** (start). In a new game, press **A** through the opening story; at the name screen pick letters with **A**, then press **START** and **A** to confirm it, and keep pressing **A** until the catching screen opens.
+2. Later, from the main menu: press **A** on **つかまえる** (catch), then **A** on a pheromone jar.
+3. The screen says **サ~チ...** (searching). Hold a key on the TV remote and keep holding it.
+4. After a few seconds it says **はっけん!** (found), then **ロックオン!** (locked on). Press **A** there. Without it the catch fails (**失敗...**).
+5. The light percentage shows, then **れんだせよ!** (mash the button!). Press **A** quickly, about 5 times a second or more, until the screen changes. 3 times a second failed in testing.
+6. On **つかまえる?** (catch it?) press **A** on **はい** (yes). The game says how many Chaliens you have caught.
 
 ### How it works
 - A real remote doesn't send a solid flash: it sends bursts of a 36-40 kHz carrier. The virtual remote does the same, with each maker's real timings and the key codes from the public [irdb](https://github.com/probonopd/irdb) tables.
