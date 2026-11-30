@@ -31,10 +31,13 @@ The TV remote is in the Windows version only.
 | Chee-Chai Alien (Japan) | You catch Chaliens by aiming the Game Boy at a light. The game was made for lamp light, but a remote's light counts too: hold a key and the game finds an alien | **Works.** Played from a new game: Chaliens caught with all 12 makers and with **Auto**. With no key held, nothing is found |
 | Phantom Zona / Kaijin Zona (Japan) | Any infrared source, such as a remote, makes new riddles | **Not reached by playing yet.** A new game's main menu only has Adventure Mode, and the infrared screen is in a menu that isn't open yet. Run directly, the game's infrared code does detect the remote and sample its signal |
 | Robopon Sun (USA), Robot Poncots Sun, Star, Moon and Comic Bom Bom (Japan) | A remote aimed at the **cartridge's** own infrared window opens Hunter's locked treasure chests, and later lets Grandpa Hogle's power-up unit boost a Robopon. What a chest holds depends on the remote's maker and key | **Works.** Played from a new game in Robopon Sun (USA) and in all five Japanese cartridges, including the original Game Boy sample cartridge Robot Ponkots Sun Comic Bom Bom Special Version. The first chest, in Capri Town, opened with **Auto** and with every maker tried, each giving its own item. With no key pressed, the game keeps waiting. The unreleased US Star prototype wasn't played |
+| Shin Megami Tensei Devil Children: Shiro no Sho (Japan) | Dian Cecht's **infrared fusion** (セキガイセンガッタイ): a remote signal during a fusion causes a fusion accident, which can give a different demon or change its stats | **Works.** Dian Cecht's lab is late in the game, so his shop was opened from a new game's first room with a memory edit that does what talking to him does. The fusion, the remote read and the results are the game's own. Auto and all 12 makers set off the accident. With no key the fusion ends normally |
 
 "Played" means the game was started normally and driven with button presses to the screen that asks for the remote, and the remote key was pressed there. "Run directly" means only the game's own receive routine was run from the title screen; it doesn't cover getting to that point by playing.
 
 One more game uses the infrared sensor but not a remote, so the TV remote doesn't cover it: **Zok Zok Heroes** reads its own toy, the Full Changer.
+
+Devil Children: Kuro no Sho and Aka no Sho don't use infrared at all: their code never reads the infrared port. Infrared fusion is only in Shiro no Sho.
 
 ### Setup
 1. Load the game. It has to run in Game Boy Color mode: set **Emulation > Game Boy Model** to **Game Boy Color** or **Automatic**. Robopon is the exception: it reads the remote through its cartridge, not the Game Boy Color's port. Its remote code also received the signal on a Super Game Boy 2, and the original Game Boy sample cartridge (Robot Ponkots Sun Comic Bom Bom Special Version) was played in Game Boy mode.
@@ -145,6 +148,17 @@ The last five are low because a held key on those remotes sends only a short rep
 
 Before the chest scene, Robopon Sun (USA)'s remote code was also run on its own with Power from **Auto** and from each of the 12 makers. It accepted every one.
 
+**Devil Children: Shiro no Sho.** Any key of any maker causes the accident. What it does isn't fixed to the key: in each fusion the game rolls a 50% chance, and only when it passes does the signal pick the accident; otherwise the game picks one at random. So the same key can give something else in another fusion. Fusing プチフロスト and ネコマタ (Nekomata), with the key held through the moment the game reads it:
+
+| Remote | Result |
+|---|---|
+| No key | サンドドラゴン (Sand Dragon), the normal result |
+| Sony (also what **Auto** picks) Power, Samsung Power | Accident: **メッチー** instead of Sand Dragon |
+| Sony 1, Sony CH+, Sharp Power, JVC Power, Pioneer Power | Accident: Sand Dragon with every stat 3 higher |
+| Panasonic, Toshiba, Hitachi, Sanyo, LG, Philips Power | The accident animation plays, then a plain Sand Dragon |
+
+The game also has accidents that lower the stats or give one of 11 rare demons; they didn't come up in testing. The game looks for the signal for only about 1/20 of a second. A Mitsubishi remote missed it once, between two of its signals, and was read at the 8 other timings tried.
+
 ### Mission: Impossible, step by step
 This turns the Game Boy into a remote that sends your chosen maker's keys.
 1. Pick a language and press **A**.
@@ -204,6 +218,13 @@ The first remote chest is in Capri Town, the town you start in, under Dr. Disc's
 
 Hunter has more remote chests in Illusion Village and at the bottom of the well in Carol Village. Once the company has 10 floors, Grandpa Hogle's remote controlled power-up unit in his office boosts each Robopon once with a remote. These weren't played; the game uses the same remote code for all of them.
 
+### Devil Children: Shiro no Sho, step by step
+1. Reach Dian Cecht (**ディアン・ケヒト**) in the Deep Hole's Angel Prison (**ディープホール・テンシのろうごく**), late in the game. Talk to him: he introduces **セキガイセンガッタイ** (infrared fusion).
+2. Pick **ガッタイする** (fuse), then choose two demons, pressing **A** on each and **はい** (yes) to confirm it.
+3. The game names the demon they make (**〜ができそうです これでいいですか?**). Pick **はい**.
+4. Two summoning circles call the demons, which flicker together and flash white. Hold a key on the TV remote from the white flash until the new demon stands on screen. The game looks for the signal once, just before the new demon speaks.
+5. With a signal, the new demon breaks up and the game says **ガッタイジコが おこりました!** (a fusion accident happened!) and what came of it. Without one, the new demon just greets you (**わたしは 〜 こんごともよろしく**).
+
 ### How it works
 - A real remote doesn't send a solid flash: it sends bursts of a 36-40 kHz carrier. The virtual remote does the same, with each maker's real timings and the key codes from the public [irdb](https://github.com/probonopd/irdb) tables.
 - The Game Boy Color's sensor is a plain light sensor, so it sees the carrier's individual pulses. The games are written for that: they treat short dark gaps as part of a burst, or count how often the sensor sees light during one.
@@ -215,3 +236,4 @@ Hunter has more remote chests in Illusion Village and at the bottom of the well 
 - [Shonumi's article](https://shonumi.github.io/articles/art11.html) on Game Boy Color infrared, and the game list in [Dan Docs](https://shonumi.github.io/dandocs.html).
 - Bomberman Max's hidden panels: [Bomberpedia](https://bomberpedia.shoutwiki.com/wiki/List_of_Hidden_Areas_in_Bomberman_MAX).
 - Robopon's remote chests: XYZ_Jasper's [Robopon: Sun Version guide](https://gamefaqs.gamespot.com/gbc/575974-robopon-sun-version/faqs/65935) on GameFAQs.
+- Devil Children's infrared fusion: the [白の書 赤外線合体 page](https://wikiwiki.jp/devichil/%E7%99%BD%E3%81%AE%E6%9B%B8-%E8%B5%A4%E5%A4%96%E7%B7%9A%E5%90%88%E4%BD%93) of the Devil Children wiki.
