@@ -30,14 +30,14 @@ The TV remote is in the Windows version only.
 | B-Daman Bakugaiden V - Final Mega Tune (Japan) | **リモコン** (Remote Control) in the base menu gives an armor or an item for the signal | **Works.** Played from a new game with every key of all 12 makers |
 | Chee-Chai Alien (Japan) | You catch Chaliens by aiming the Game Boy at a light. The game was made for lamp light, but a remote's light counts too: hold a key and the game finds an alien | **Works.** Played from a new game: Chaliens caught with all 12 makers and with **Auto**. With no key held, nothing is found |
 | Phantom Zona / Kaijin Zona (Japan) | Any infrared source, such as a remote, makes new riddles | **Not reached by playing yet.** A new game's main menu only has Adventure Mode, and the infrared screen is in a menu that isn't open yet. Run directly, the game's infrared code does detect the remote and sample its signal |
-| Robopon Sun, Star and Moon (Robot Poncots in Japan) | A remote aimed at the **cartridge's** own infrared window opens Hunter's locked treasure chests, and later lets Grandpa Hogle's power-up unit boost a Robopon. What a chest holds depends on the remote's maker and key | **Works.** Played in Robopon Sun (USA) from a new game: the first chest, in Capri Town, opened with **Auto** and with every maker tried, each giving its own item. With no key pressed, the game keeps waiting. Star, Moon and the Japanese versions weren't played |
+| Robopon Sun (USA), Robot Poncots Sun, Star, Moon and Comic Bom Bom (Japan) | A remote aimed at the **cartridge's** own infrared window opens Hunter's locked treasure chests, and later lets Grandpa Hogle's power-up unit boost a Robopon. What a chest holds depends on the remote's maker and key | **Works.** Played from a new game in Robopon Sun (USA) and in all five Japanese cartridges, including the original Game Boy sample cartridge Robot Ponkots Sun Comic Bom Bom Special Version. The first chest, in Capri Town, opened with **Auto** and with every maker tried, each giving its own item. With no key pressed, the game keeps waiting. The unreleased US Star prototype wasn't played |
 
 "Played" means the game was started normally and driven with button presses to the screen that asks for the remote, and the remote key was pressed there. "Run directly" means only the game's own receive routine was run from the title screen; it doesn't cover getting to that point by playing.
 
 One more game uses the infrared sensor but not a remote, so the TV remote doesn't cover it: **Zok Zok Heroes** reads its own toy, the Full Changer.
 
 ### Setup
-1. Load the game. It has to run in Game Boy Color mode: set **Emulation > Game Boy Model** to **Game Boy Color** or **Automatic**. Robopon is the exception: it reads the remote through its cartridge, not the Game Boy Color's port. Its remote code also received the signal on a Super Game Boy 2.
+1. Load the game. It has to run in Game Boy Color mode: set **Emulation > Game Boy Model** to **Game Boy Color** or **Automatic**. Robopon is the exception: it reads the remote through its cartridge, not the Game Boy Color's port. Its remote code also received the signal on a Super Game Boy 2, and the original Game Boy sample cartridge (Robot Ponkots Sun Comic Bom Bom Special Version) was played in Game Boy mode.
 2. Pick the remote's maker in **Input > TV Remote**. **None** puts the remote and the TV away. The choice is remembered.
 3. Give the remote's keys some keyboard keys or gamepad buttons in **Input > Customize Hotkeys**: the **TV Remote** tab has one hotkey per remote key. No keys are assigned at first.
 4. In the game, go to the screen that waits for the remote and hold one of your keys. A held key repeats, like a real remote.
@@ -132,18 +132,18 @@ The last five are low because a held key on those remotes sends only a short rep
 
 **Phantom Zona.** Not played to its infrared screen yet.
 
-**Robopon.** Any key of any maker opens a chest. What's inside depends on the maker and the key. The first chest, in Capri Town:
+**Robopon and Robot Poncots.** Any key of any maker opens a chest. What's inside depends on the cartridge, the maker and the key, not on when the key is pressed. The first chest, in Capri Town:
 
-| Maker | Key | Found |
-|---|---|---|
-| Sony (also what **Auto** picks) | Power | LOSTCODE |
-| Panasonic | Power | RECOVDISK |
-| Toshiba | 1 | SOLAR-SYS |
-| Philips | Power | SHORTCUT |
-| Pioneer | 4 | SOLAR-SYS |
-| Sharp | CH+ | SPEEDMEM |
+| Maker | Key | Robopon Sun (USA) | Robot Poncots Sun | Robot Poncots Star, Moon, Comic Bom Bom | Robot Ponkots Sun Comic Bom Bom (sample) |
+|---|---|---|---|---|---|
+| Sony (also what **Auto** picks) | Power | LOSTCODE | かくしコマンド | ながぐつ | そら |
+| Panasonic | Power | RECOVDISK | ふっきプログラム | かくしコマンド | ビームアーム |
+| Toshiba | 1 | SOLAR-SYS | ソーラーシステム | ソーラーシステム | ガイアハンド |
+| Philips | Power | SHORTCUT | ながぐつ | わかめ | わかめ |
+| Pioneer | 4 | SOLAR-SYS | ソーラーシステム | ソーラーシステム | ガイアハンド |
+| Sharp | CH+ | SPEEDMEM | スピードメモリー | ソーラーシステム | うみぶどう |
 
-Before the chest scene, the game's remote code was also run on its own with Power from **Auto** and from each of the 12 makers. It accepted every one.
+Before the chest scene, Robopon Sun (USA)'s remote code was also run on its own with Power from **Auto** and from each of the 12 makers. It accepted every one.
 
 ### Mission: Impossible, step by step
 This turns the Game Boy into a remote that sends your chosen maker's keys.
@@ -192,15 +192,15 @@ Played in stage 1-14 of Blue Champion (USA). The stage itself was reached with a
 5. The light percentage shows, then **れんだせよ!** (mash the button!). Press **A** quickly, about 5 times a second or more, until the screen changes. 3 times a second failed in testing.
 6. On **つかまえる?** (catch it?) press **A** on **はい** (yes). The game says how many Chaliens you have caught.
 
-### Robopon Sun, step by step
-The first remote chest is in Capri Town, the town you start in, under Dr. Disc's house.
-1. Start a new game and play through the opening until Grandpa Hogle gives you Sunny and 1000 gold.
+### Robopon and Robot Poncots, step by step
+The first remote chest is in Capri Town, the town you start in, under Dr. Disc's house. The Japanese versions have the same town and the same chest; their texts are given in brackets.
+1. Start a new game (**はじめからあそぶ** on the Japanese title screen) and play through the opening until Grandpa Hogle gives you your first Robopon and 1000 gold.
 2. Leave the company building into Capri Town and go to the two houses on the left side of town. Dr. Disc's is the lower one.
 3. To the left of that house are two pairs of treasure chests, with a gap between the pairs. Its lower-left corner has a cracked tile, right next to the gap. Walk into the gap from the left and keep walking **RIGHT** into the cracked tile. You enter the basement.
 4. Walk up and right to the blue-haired man, Hunter. He says the chest next to him is locked and opens with a remote control. Pressing **A** on the chest itself only says **It's locked and I can't open it.**
-5. Talk to Hunter again. He asks **Do you want to use the remote control on the chest?** Pick **Yes**.
-6. The game says **Press any button on your remote control.** Press a key on the TV remote.
-7. The chest opens and the game says **Found** and the item.
+5. Talk to Hunter again. He asks **Do you want to use the remote control on the chest?** (**リモコンシャワーを あびせるかい?**) Pick **Yes** (**はい**).
+6. The game says **Press any button on your remote control.** (**リモコンのボタンをおしてね**) Press a key on the TV remote.
+7. The chest opens and the game says **Found** and the item (**〜をみつけた**).
 
 Hunter has more remote chests in Illusion Village and at the bottom of the well in Carol Village. Once the company has 10 floors, Grandpa Hogle's remote controlled power-up unit in his office boosts each Robopon once with a remote. These weren't played; the game uses the same remote code for all of them.
 
