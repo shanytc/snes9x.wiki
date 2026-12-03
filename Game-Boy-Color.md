@@ -8,6 +8,7 @@
 - Game Boy Color (You are here)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
 - [Real Time Clock](https://github.com/shanytc/snes9x/wiki/Real-Time-Clock)
+- [SNES](https://github.com/shanytc/snes9x/wiki/SNES)
 - [Sunsoft Pachinko](https://github.com/shanytc/snes9x/wiki/Sunsoft-Pachinko)
 - [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
 - [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
@@ -22,7 +23,7 @@ SuperSnes9x has its own Game Boy, Game Boy Color and Super Game Boy core built i
 
 ## What you need
 
-- **The games**: `.gb` and `.gbc` files, or the same inside a `.zip`, `.7z` or `.jma`. Not supplied.
+- **The games**: `.gb` and `.gbc` files, or the same inside a `.zip`, `.gz` or `.jma`. Not supplied.
 - **The boot ROMs (optional)**: the short program a real console runs before the cartridge, which shows the Nintendo logo. **File → BIOS Manager**, group **Handheld Systems**:
   - **Game Boy Color**: `cgb_boot.bin` (2,048 or 2,304 bytes). Adds the boot logo, and the colour palette a Game Boy Color picks for an original Game Boy game.
   - **Game Boy**: `dmg_boot.bin` (256 bytes). Adds the boot logo.

@@ -8,6 +8,7 @@
 - [Game Boy Color](https://github.com/shanytc/snes9x/wiki/Game-Boy-Color)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
 - [Real Time Clock](https://github.com/shanytc/snes9x/wiki/Real-Time-Clock)
+- [SNES](https://github.com/shanytc/snes9x/wiki/SNES)
 - [Sunsoft Pachinko](https://github.com/shanytc/snes9x/wiki/Sunsoft-Pachinko)
 - [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
 - [Nintendo SuperDisc](https://github.com/shanytc/snes9x/wiki/SuperDisc)
@@ -22,7 +23,7 @@ SuperSnes9x has its own Game Boy, Game Boy Color and Super Game Boy core built i
 
 ## What you need
 
-- **The games**: `.gb` files, or the same inside a `.zip`, `.7z` or `.jma`. Not supplied.
+- **The games**: `.gb` files, or the same inside a `.zip`, `.gz` or `.jma`. Not supplied.
 - **The boot ROM (optional)**: the short program a real Game Boy runs before the cartridge, which scrolls the Nintendo logo down and plays the "ding". **File → BIOS Manager**, group **Handheld Systems**, row **Game Boy**: `dmg_boot.bin` (256 bytes).
 
 Without a boot ROM the game starts straight away, without the logo, in exactly the state the boot ROM would have left it in.

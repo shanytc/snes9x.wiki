@@ -8,6 +8,7 @@
 - [Game Boy Color](https://github.com/shanytc/snes9x/wiki/Game-Boy-Color)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
 - [Real Time Clock](https://github.com/shanytc/snes9x/wiki/Real-Time-Clock)
+- [SNES](https://github.com/shanytc/snes9x/wiki/SNES)
 - [Sunsoft Pachinko](https://github.com/shanytc/snes9x/wiki/Sunsoft-Pachinko)
 - [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
 - Nintendo SuperDisc (You are here)
