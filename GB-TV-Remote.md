@@ -4,6 +4,7 @@
 - [Barcode Taisen Bardigun](https://github.com/shanytc/snes9x/wiki/Barcode-Taisen-Bardigun)
 - [GB Mobile Adapter](https://github.com/shanytc/snes9x/wiki/GB-Mobile-Adapter)
 - GB TV Remote (You are here)
+- [Game Boy](https://github.com/shanytc/snes9x/wiki/Game-Boy)
 - [Game Boy Color](https://github.com/shanytc/snes9x/wiki/Game-Boy-Color)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
 - [Real Time Clock](https://github.com/shanytc/snes9x/wiki/Real-Time-Clock)
