@@ -4,11 +4,13 @@
 - [Barcode Taisen Bardigun](https://github.com/shanytc/snes9x/wiki/Barcode-Taisen-Bardigun)
 - [GB Mobile Adapter](https://github.com/shanytc/snes9x/wiki/GB-Mobile-Adapter)
 - [GB TV Remote](https://github.com/shanytc/snes9x/wiki/GB-TV-Remote)
+- [Game Boy Color](https://github.com/shanytc/snes9x/wiki/Game-Boy-Color)
 - [Nintendo Super System](https://github.com/shanytc/snes9x/wiki/Nintendo-Super-System)
 - [Real Time Clock](https://github.com/shanytc/snes9x/wiki/Real-Time-Clock)
 - [Sunsoft Pachinko](https://github.com/shanytc/snes9x/wiki/Sunsoft-Pachinko)
 - [Super Famicom Box](https://github.com/shanytc/snes9x/wiki/Super-Famicom-Box)
 - Nintendo SuperDisc (You are here)
+- [Tests](https://github.com/shanytc/snes9x/wiki/Tests)
 - [XBand](https://github.com/shanytc/snes9x/wiki/XBand)
 
 # Nintendo SuperDisc (SNES CD-ROM)
