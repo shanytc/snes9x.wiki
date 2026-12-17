@@ -26,6 +26,4 @@ Here you will find some valuable information and guides how to setup the SuperSn
 2. 
 [gambatte-tests-pack-0.1.zip](https://github.com/user-attachments/files/35818513/gambatte-tests-pack-0.1.zip)
  - based on https://github.com/pokemon-speedrunning/gambatte-core
-2. [language-pack-0.6.zip](https://github.com/user-attachments/files/35818280/language-pack-0.6.zip)
-
-
+2. [language-pack-0.7.zip](https://github.com/user-attachments/files/36520877/language-pack-0.7.zip)
