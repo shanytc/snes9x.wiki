@@ -21,8 +21,6 @@ Here you will find some valuable information and guides how to setup the SuperSn
 - [XBand](https://github.com/shanytc/snes9x/wiki/XBand)
 
 ## Files to enhance SuperSnes9x:
-1. [acid-tests-pack-0.2.zip](https://github.com/user-attachments/files/35818504/acid-tests-pack-0.2.zip)
- - based on https://tomek.rekawek.eu/GBEmulatorShootout/
-2. [gambatte-tests-pack-0.1.zip](https://github.com/user-attachments/files/35818513/gambatte-tests-pack-0.1.zip)
- - based on https://github.com/pokemon-speedrunning/gambatte-core
+1. [acid-tests-pack-0.2.zip](https://github.com/user-attachments/files/35818504/acid-tests-pack-0.2.zip) (based on https://tomek.rekawek.eu/GBEmulatorShootout/)
+2. [gambatte-tests-pack-0.1.zip](https://github.com/user-attachments/files/35818513/gambatte-tests-pack-0.1.zip) (based on https://github.com/pokemon-speedrunning/gambatte-core)
 2. [language-pack-0.7.zip](https://github.com/user-attachments/files/36520877/language-pack-0.7.zip)
